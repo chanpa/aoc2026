@@ -1,10 +1,10 @@
 from pathlib import Path
 
-from helpers.files import load_file
+from helpers.files import load_as_list
 
 cur_path = Path(__file__)
-test_data = load_file(cur_path.parent / f"{cur_path.name}.test")
-data = load_file(cur_path.parent / f"{cur_path.name}.data")
+test_data = load_as_list(cur_path.parent / f"{cur_path.stem}.test")
+data = load_as_list(cur_path.parent / f"{cur_path.stem}.data")
 
 
 def part1(data: list[str]) -> list[str]:

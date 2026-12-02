@@ -2,10 +2,10 @@ import math
 from collections import Counter
 from pathlib import Path
 
-from helpers.files import load_file
+from helpers.files import load_as_list
 
-test_data = [int(n) for n in load_file(Path(__file__).parent / "day1.test")]
-data = [int(n) for n in load_file(Path(__file__).parent / "day1.data")]
+test_data = [int(n) for n in load_as_list(Path(__file__).parent / "day1.test")]
+data = [int(n) for n in load_as_list(Path(__file__).parent / "day1.data")]
 
 
 def part1(data: list[int]):

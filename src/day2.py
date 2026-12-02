@@ -1,11 +1,11 @@
 from collections import Counter
 from pathlib import Path
 
-from helpers.files import load_file
+from helpers.files import load_as_str
 
 cur_path = Path(__file__)
-test_data = load_file(cur_path.parent / f"{cur_path.stem}.test")
-data = load_file(cur_path.parent / f"{cur_path.stem}.data")
+test_data = load_as_str(cur_path.parent / f"{cur_path.stem}.test").strip()
+data = load_as_str(cur_path.parent / f"{cur_path.stem}.data").strip()
 
 vals = {
     "r": 0,
@@ -55,10 +55,10 @@ def best_move(freqs: Counter[str], cur_wp: str) -> tuple[str, int]:
 
 
 if __name__ == "__main__":
-    for d in test_data:
-        print(f"{part1(d.strip())=}")
-    print(f"{part1(data[0].strip())=}")
+    for test_d in test_data.split("\n"):
+        print(f"{part1(test_d)=}")
+    print(f"{part1(data)=}")
 
-    for test_d in test_data:
-        print(f"{part2(test_d.strip())=}")
-    print(f"{part2(data[0].strip())=}")
+    for test_d in test_data.split("\n"):
+        print(f"{part2(test_d)=}")
+    print(f"{part2(data)}")
