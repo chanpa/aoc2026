@@ -15,9 +15,7 @@ def part1(data: list[int]):
 
 def part2(data: list[int]):
     freq = Counter(data)
-    least = freq.most_common()[-3:]
-    print(least)
-    return math.prod(i for i, _ in least)
+    return math.prod(i for i, _ in freq.most_common()[-3:])
 
 
 if __name__ == "__main__":
