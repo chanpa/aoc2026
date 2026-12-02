@@ -1,0 +1,22 @@
+from pathlib import Path
+
+from helpers.files import load_file
+
+cur_path = Path(__file__)
+test_data = load_file(cur_path.parent / f"{cur_path.name}.test")
+data = load_file(cur_path.parent / f"{cur_path.name}.data")
+
+
+def part1(data: list[str]) -> list[str]:
+    return data
+
+
+def part2(data: list[str]) -> list[str]:
+    return data
+
+
+if __name__ == "__main__":
+    print(f"{part1(test_data)}")
+    print(f"{part1(data)}")
+    print(f"{part2(test_data)}")
+    print(f"{part2(data)}")
