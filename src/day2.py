@@ -61,4 +61,4 @@ if __name__ == "__main__":
 
     for test_d in test_data.split("\n"):
         print(f"{part2(test_d)=}")
-    print(f"{part2(data)}")
+    print(f"{part2(data)=}")
